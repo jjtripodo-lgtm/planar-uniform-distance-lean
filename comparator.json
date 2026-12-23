@@ -1,0 +1,19 @@
+{
+  "challenge_module": "PlanarUniformRelease.Challenge",
+  "solution_module": "PlanarUniformRelease.Solution",
+  "theorem_names": [
+    "PlanarUniform.H_positive",
+    "PlanarUniform.planarMeasure_probability",
+    "PlanarUniform.planar_halfdisk_mass_outside",
+    "PlanarUniform.literal_planar_distance_uniform",
+    "PlanarUniform.planar_nonradial_quarter_turn",
+    "PlanarUniform.exists_planar_uniform_iid_distance",
+    "PlanarUniform.real_no_uniform_iid_distance"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
+
