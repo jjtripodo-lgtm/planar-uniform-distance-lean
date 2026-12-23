@@ -1,7 +1,7 @@
 version: "v0.4"
 project:
   name: "Exactly uniform distances between independent random points: the plane is the minimum dimension"
-  description: "An explicit harmonic tilt of projected sphere area defines a positive probability on the planar disk of radius one-half. Its actual independent-pair Euclidean distance pushforward equals Lebesgue measure restricted to [0,1]. Positivity, normalization, half-disk support, and non-invariance under a quarter-turn are proved, using all mixed moments and a finite telescoping certificate. This is a continuum one-edge marginal, not a finite separated point-set construction."
+  description: "An explicit harmonic tilt of projected sphere area defines a positive probability on the planar disk of radius one-half. Its actual independent-pair Euclidean distance pushforward equals Lebesgue measure restricted to [0,1]. Positivity, normalization, half-disk support, and non-invariance under a quarter-turn are proved, using all mixed moments and a finite telescoping certificate. No probability law on the real line has the uniform [0,1] distance law for two independent draws, so dimension two is minimal. The planar construction was independently developed; the real-line impossibility adapts Did's earlier characteristic-function argument. This is a continuum one-edge marginal, not a finite separated point-set construction."
   authors: ["John Tripodo"]
   responsible_maintainers: ["John Tripodo"]
   license: "Apache-2.0"
@@ -9,10 +9,6 @@ classification:
   arxiv: ["math.PR", "math.MG"]
   msc2020: ["60D05", "60E10", "52A22"]
 sources:
-  - title: "Exactly uniform distances between independent random points: the plane is the minimum dimension"
-    type: "original-proof"
-    relationship: "other"
-    note: "Original proof presented by this substantive development; worldwide priority is not asserted."
   - title: "What distribution over X yields uniformly distributed distances between elements of X?"
     type: "web"
     id: "https://math.stackexchange.com/questions/4415821/what-distribution-over-x-yields-uniformly-distributed-distances-between-elements"
@@ -39,8 +35,8 @@ sources:
         role: "answer author (pseudonym)"
     type: "web"
     id: "https://math.stackexchange.com/a/647726"
-    relationship: "background"
-    note: "22 January 2014, revised 2017; characteristic-function obstruction for independent real differences. This argument gives the real-line impossibility in the paper."
+    relationship: "adapts"
+    note: "22 January 2014, revised 2017; the separately compared real_no_uniform_iid_distance theorem adapts Did’s characteristic-function obstruction for independent identically distributed real differences, applied to the signed difference of two real draws. The planar positive construction and its moment verification were developed independently in this work; worldwide priority is not asserted."
   - title: "Random distance distribution for spherical objects: general theory and applications to physics"
     authors: ["Shu-Ju Tu", "Ephraim Fischbach"]
     id: "10.1088/0305-4470/35/31/303"
