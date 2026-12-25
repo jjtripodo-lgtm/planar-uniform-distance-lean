@@ -1,5 +1,9 @@
 # Exactly uniform distances between independent random points: the plane is the minimum dimension
 
+[Paper on Hexagon](https://hexagonmath.org/2612.06712v1) · [Palomar registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000220&version=1) · [Registered source](https://github.com/jjtripodo-lgtm/planar-uniform-distance-lean/tree/2724d59f926b2200dcb3c9797db13912c6c6ac1b)
+
+Palomar registered 7 Lean declarations at commit `2724d59f926b`. See [comparator.json](https://github.com/jjtripodo-lgtm/planar-uniform-distance-lean/blob/2724d59f926b2200dcb3c9797db13912c6c6ac1b/comparator.json) for the exact theorem names.
+
 An explicit positive probability on `ℂ` (the Euclidean plane), supported on the disk of radius 1/2, has the remarkable property that if X and Y are independently drawn from that probability, then their distance is exactly uniform on [0,1]. The result is equality of the actual product-measure distance pushforward with Lebesgue measure restricted to [0,1]. The endpoints do not share a latent random radius or any other randomness.
 
 The construction takes the uniform height-angle chart of the unit sphere, forms its horizontal complex coordinate z, and tilts by
@@ -31,9 +35,12 @@ lake build PlanarUniformRelease
 lake comparator --config comparator.json
 ```
 
-The Challenge has deliberate proof holes, never imported into the Solution. The Solution has no sorry or custom axioms. Strict kernel replay of the original integrated theorem, module-system port and dimension-one impossibility reports only propext, Classical.choice and Quot.sound. Seven independently stated theorem types were checked by direct exact proof substitution. A subsequent independent replay on a working protected host built the exact proof package from an empty build directory (pinned dependency objects reused) and ran `lake comparator --config comparator.json` successfully, with all seven declarations accepted and only the standard axioms. The earlier local sandbox startup failure was not bypassed. This is a protected Comparator receipt, not a Palomar registration or editorial decision. Build and verify the exact frozen source.
+The Challenge has deliberate proof holes, never imported into the Solution. The Solution has no sorry or custom axioms. Strict kernel replay of the original integrated theorem, module-system port and dimension-one impossibility reports only propext, Classical.choice and Quot.sound. Seven independently stated theorem types were checked by direct exact proof substitution. A subsequent independent replay on a working protected host built the exact proof package from an empty build directory (pinned dependency objects reused) and ran `lake comparator --config comparator.json` successfully, with all seven declarations accepted and only the standard axioms. The earlier local sandbox startup failure was not bypassed. For a reproducible build, use the registered source linked above.
 
 ## Origins, credit and limitations
 
-The inverse distance-law question was publicly posed in 2022 (Mathematics Stack Exchange question 4415821). Aldous–Blanc–Curien (2025) formulate the distance problem for measured metric spaces; Gross (2025) obtains uniform distances with arc-length and Hamming metrics, not fixed planar Euclidean distance. The real-line obstruction uses the classical characteristic-function argument (Did, 2014). See the accompanying paper and structured citations for these and other related works. The result is independently constructed, with no worldwide-priority assertion. The work used AI-assisted mathematics and formalization and separate AI review; these checks do not constitute human mathematical review. The proof development is substantive, not a thin wrapper. The private release candidate is staged under the proposed Apache-2.0 license; publication authorization and required personal attestations remain with the responsible human contributor.
+The inverse distance-law question was publicly posed in 2022 (Mathematics Stack Exchange question 4415821). Aldous–Blanc–Curien (2025) formulate the distance problem for measured metric spaces; Gross (2025) obtains uniform distances with arc-length and Hamming metrics, not fixed planar Euclidean distance. The real-line obstruction uses the classical characteristic-function argument (Did, 2014). See the accompanying paper and structured citations for these and other related works. The result is independently constructed, with no worldwide-priority assertion. The work used AI-assisted mathematics and formalization and separate AI review; these checks do not constitute human mathematical review.
 
+## License
+
+[Apache License 2.0](LICENSE)
