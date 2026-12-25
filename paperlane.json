@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2612.06712",
+      "version": 1,
+      "scope": "The explicit measure, independent-pair distance law and real-line obstruction. Section 6 separates these results from the written area-density calculation, central symmetry and supplementary impossibility results.",
+      "results": [
+        {
+          "label": "Lemma 1 and Theorem 1 (positivity)",
+          "declaration": "PlanarUniform.H_positive",
+          "source_path": "PlanarUniformRelease/Solution.lean",
+          "source_line": 291,
+          "note": "H exceeds 5/48 on the open unit disk."
+        },
+        {
+          "label": "Theorem 1 (normalization)",
+          "declaration": "PlanarUniform.planarMeasure_probability",
+          "source_path": "PlanarUniformRelease/Solution.lean",
+          "source_line": 487,
+          "note": "The constructed planar measure has mass one."
+        },
+        {
+          "label": "Theorem 1 (support)",
+          "declaration": "PlanarUniform.planar_halfdisk_mass_outside",
+          "source_path": "PlanarUniformRelease/Solution.lean",
+          "source_line": 1756,
+          "note": "The measure gives zero mass outside the disk of radius 1/2."
+        },
+        {
+          "label": "Theorem 1 (distance law)",
+          "declaration": "PlanarUniform.literal_planar_distance_uniform",
+          "source_path": "PlanarUniformRelease/Solution.lean",
+          "source_line": 1702,
+          "note": "The pushforward of the product measure under distance is uniform on [0,1]."
+        },
+        {
+          "label": "Theorem 1 (quarter turn)",
+          "declaration": "PlanarUniform.planar_nonradial_quarter_turn",
+          "source_path": "PlanarUniformRelease/Solution.lean",
+          "source_line": 1779,
+          "note": "A quarter turn changes the measure."
+        },
+        {
+          "label": "Proposition 1 (planar existence)",
+          "declaration": "PlanarUniform.exists_planar_uniform_iid_distance",
+          "source_path": "PlanarUniformRelease/Solution.lean",
+          "source_line": 1789,
+          "note": "The two-dimensional witness combines probability, support, uniform distances and nonradiality."
+        },
+        {
+          "label": "Proposition 1 (dimension one)",
+          "declaration": "PlanarUniform.real_no_uniform_iid_distance",
+          "source_path": "PlanarUniformRelease/Solution.lean",
+          "source_line": 1835,
+          "note": "No probability measure on the real line realizes the unit uniform independent-pair distance law."
+        }
+      ]
+    }
+  ]
+}
